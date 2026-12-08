@@ -8,6 +8,8 @@
 
 [🌐 اجرای نسخهٔ نصب‌شوندهٔ وب](https://s110m.github.io/quran-revelation-search/)
 
+[📖 راهنمای کامل استفاده در Windows، Android، iPhone/iPad و macOS](docs/USER_GUIDE.md)
+
 نسخهٔ وب پس از نخستین بارگذاری آفلاین کار می‌کند و می‌توان آن را روی صفحهٔ اصلی Android و iPhone یا Dock مک نصب کرد. بسته‌های بومی هر سیستم‌عامل نیز به‌صورت خودکار در بخش Actions/Releases ساخته می‌شوند:
 
 - Android: فایل‌های APK و AAB
