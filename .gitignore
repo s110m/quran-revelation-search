@@ -20,12 +20,17 @@ history_man_god.pptx
 
 nezame_hooshman.DOCX
 
-.pytest_tmp
+.pytest_tmp*/
 
 .pytest_chche
 
 __pycache__
 
 tmp
+
+# Local signing credentials (never commit these)
+quran_app/android/key.properties
+*.jks
+*.keystore
 
 nezame_hooshmand.DOCX

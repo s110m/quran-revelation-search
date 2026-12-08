@@ -1,0 +1,35 @@
+{
+    "name": "Quran Search",
+    "short_name": "Quran Search",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#073F32",
+    "theme_color": "#1F6654",
+    "description": "Offline Persian Quran search with approximate revelation metadata.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
